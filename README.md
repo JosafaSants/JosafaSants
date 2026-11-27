@@ -55,7 +55,7 @@
 </td>
 <td width="50%" valign="top">
 
-### 🧠 IntelliDoc RAG Multimodal
+### 🧠 [IntelliDoc RAG Multimodal](https://github.com/JosafaSants/IntelliDoc-RAG-Multimodal)
 🇧🇷 Sistema completo de *Retrieval-Augmented Generation* que ingere PDFs e imagens, transforma em embeddings semânticos e responde perguntas em linguagem natural — com avaliação automática de fidelidade via RAGAS (score médio 0.81).
 
 🇺🇸 Full *Retrieval-Augmented Generation* system that ingests PDFs and images, converts them into semantic embeddings, and answers questions in natural language — with automatic faithfulness evaluation via RAGAS (average score 0.81).
@@ -64,16 +64,16 @@
 - 🇧🇷 Pipeline RAG end-to-end com LangChain + Pinecone + GPT-4o-mini / 🇺🇸 End-to-end RAG pipeline with LangChain + Pinecone + GPT-4o-mini
 - 🇧🇷 OCR de imagens com Tesseract 5.5 integrado ao mesmo pipeline / 🇺🇸 Image OCR with Tesseract 5.5 integrated into the same pipeline
 - 🇧🇷 Ingestão incremental por hash MD5 — zero re-processamento / 🇺🇸 Incremental ingestion via MD5 hash — zero reprocessing
-- 🇧🇷 Interface Streamlit com upload, chat e scores RAGAS em tempo real / 🇺🇸 Streamlit interface with upload, chat, and live RAGAS scores
+- 🇧🇷 Interface Streamlit e aplicação React com backend FastAPI para upload e consultas / 🇺🇸 Streamlit interface and React application with a FastAPI backend for uploads and queries
 
-`Python` · `LangChain` · `Pinecone` · `OpenAI` · `Tesseract` · `Streamlit` · `RAGAS`
+`Python` · `LangChain` · `Pinecone` · `OpenAI` · `Tesseract` · `Streamlit` · `React` · `FastAPI` · `RAGAS`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Autonomous Multi-Agent Orchestrator
+### 🤖 [Autonomous Multi-Agent Orchestrator](https://github.com/JosafaSants/autonomous-multi-agent-orchestrator)
 🇧🇷 Sistema de 3 agentes em pipeline (LangGraph) que responde perguntas em linguagem natural sobre dados reais do Olist — traduz para SQL, executa, analisa padrões e devolve relatório narrativo executivo. Cada decisão é auditável via trilha de debug.
 
 🇺🇸 3-agent pipeline (LangGraph) that answers natural language questions about real Olist data — translates to SQL, executes, analyzes patterns, and returns an executive narrative report. Every decision is auditable via a debug trail.
@@ -89,7 +89,7 @@
 </td>
 <td width="50%" valign="top">
 
-### 📊 E-commerce Strategic Dashboard
+### 📊 [E-commerce Strategic Dashboard](https://github.com/JosafaSants/ecommerce-strategic-dashboard)
 🇧🇷 Dashboard executivo construído sobre 96k pedidos reais do Olist — EDA em Python, modelagem semântica com dbt e visualização em Power BI. Crescimento de 20x em 24 meses documentado com insights estratégicos por região.
 
 🇺🇸 Executive dashboard built on 96k real Olist orders — Python EDA, semantic modeling with dbt, and Power BI visualization. 20x growth in 24 months documented with strategic regional insights.
@@ -107,7 +107,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 RideStream Analytics Lakehouse
+### 🚀 [RideStream Analytics Lakehouse](https://github.com/JosafaSants/ridestream-analytics-lakehouse)
 🇧🇷 Pipeline de streaming em tempo real inspirado nos desafios de empresas como Uber e 99 — eventos de corridas ingeridos via Redpanda, processados com Spark Structured Streaming e organizados em arquitetura Medalhão (Bronze → Silver → Gold).
 
 🇺🇸 Real-time streaming pipeline inspired by challenges at companies like Uber and 99 — ride events ingested via Redpanda, processed with Spark Structured Streaming, and organized in a Medallion architecture (Bronze → Silver → Gold).
@@ -167,6 +167,38 @@
 - 🇧🇷 Relatórios com intervalos de confiança / 🇺🇸 Reports with confidence intervals
 
 `Python` · `TensorFlow/Keras` · `AWS Athena` · `Pandas` · `LSTM`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [DSPy Prompt Compiler](https://github.com/JosafaSants/dspy-prompt-compiler)
+🇧🇷 Projeto de compilação e otimização de prompts com DSPy. A etapa concluída coleta e filtra artigos de negócios e economia da NYT Archive API; o compilador e a API FastAPI estão planejados.
+
+🇺🇸 DSPy prompt compilation and optimization project. The completed stage collects and filters business and economy articles from the NYT Archive API; the compiler and FastAPI service are planned.
+
+`Python` · `DSPy` · `NYT API` · `FastAPI` (planejado / planned)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎲 [RPG Dungeon Master](https://github.com/JosafaSants/RPG-Dungeon-Master)
+🇧🇷 Projeto em desenvolvimento de RPG local com narrador de IA, interação em português, rolagens automáticas e personagem persistente. O repositório informa estágio inicial de estrutura base.
+
+🇺🇸 Local AI dungeon master project in development, designed for Portuguese text interaction, automatic dice rolls, and persistent characters. The repository describes an initial foundational stage.
+
+`Python` · `Ollama` · `ChromaDB` · `SQLite` · `FastAPI` · `React`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📚 [Skills Scraper](https://github.com/JosafaSants/skills-scraper)
+🇧🇷 Projeto de coleta de informações do skills.sh com geração de PDF organizado por categoria.
+
+🇺🇸 Project for collecting information from skills.sh and generating a PDF organized by category.
 
 </td>
 </tr>
